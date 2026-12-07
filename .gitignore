@@ -1,0 +1,26 @@
+# Experimental NMR data
+*.zip
+*.fid
+*.ft1
+*.jdf
+*.pdf
+*.mnova
+fid
+ser
+acqu*
+pdata/
+data/
+input/
+output/
+results/
+*.lic
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# macOS
+.DS_Store
+__MACOSX/
